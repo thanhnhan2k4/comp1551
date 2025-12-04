@@ -1,0 +1,14 @@
+C:\Users\nguye\Project\DesktopInfoSystem\DesktopInfoSystem\bin\Debug\net9.0\DesktopInfoSystem.exe
+C:\Users\nguye\Project\DesktopInfoSystem\DesktopInfoSystem\bin\Debug\net9.0\DesktopInfoSystem.deps.json
+C:\Users\nguye\Project\DesktopInfoSystem\DesktopInfoSystem\bin\Debug\net9.0\DesktopInfoSystem.runtimeconfig.json
+C:\Users\nguye\Project\DesktopInfoSystem\DesktopInfoSystem\bin\Debug\net9.0\DesktopInfoSystem.dll
+C:\Users\nguye\Project\DesktopInfoSystem\DesktopInfoSystem\bin\Debug\net9.0\DesktopInfoSystem.pdb
+C:\Users\nguye\Project\DesktopInfoSystem\DesktopInfoSystem\obj\Debug\net9.0\DesktopInfoSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nguye\Project\DesktopInfoSystem\DesktopInfoSystem\obj\Debug\net9.0\DesktopInfoSystem.AssemblyInfoInputs.cache
+C:\Users\nguye\Project\DesktopInfoSystem\DesktopInfoSystem\obj\Debug\net9.0\DesktopInfoSystem.AssemblyInfo.cs
+C:\Users\nguye\Project\DesktopInfoSystem\DesktopInfoSystem\obj\Debug\net9.0\DesktopInfoSystem.csproj.CoreCompileInputs.cache
+C:\Users\nguye\Project\DesktopInfoSystem\DesktopInfoSystem\obj\Debug\net9.0\DesktopInfoSystem.dll
+C:\Users\nguye\Project\DesktopInfoSystem\DesktopInfoSystem\obj\Debug\net9.0\refint\DesktopInfoSystem.dll
+C:\Users\nguye\Project\DesktopInfoSystem\DesktopInfoSystem\obj\Debug\net9.0\DesktopInfoSystem.pdb
+C:\Users\nguye\Project\DesktopInfoSystem\DesktopInfoSystem\obj\Debug\net9.0\DesktopInfoSystem.genruntimeconfig.cache
+C:\Users\nguye\Project\DesktopInfoSystem\DesktopInfoSystem\obj\Debug\net9.0\ref\DesktopInfoSystem.dll
